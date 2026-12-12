@@ -1,0 +1,342 @@
+﻿{
+    "prompt":  {
+                   "1":  {
+                             "class_type":  "CheckpointLoaderSimple",
+                             "inputs":  {
+                                            "ckpt_name":  "Juggernaut-XL-v9.safetensors"
+                                        }
+                         },
+                   "2":  {
+                             "class_type":  "CLIPTextEncode",
+                             "inputs":  {
+                                            "text":  "a young woman sitting on a wooden bench in a park, hands resting on her knees, barefoot, full body shot, soft afternoon light, detailed skin, cinematic photo",
+                                            "clip":  [
+                                                         "1",
+                                                         1
+                                                     ]
+                                        }
+                         },
+                   "3":  {
+                             "class_type":  "CLIPTextEncode",
+                             "inputs":  {
+                                            "text":  "blurry, low quality, extra fingers, fused fingers, deformed hands, deformed feet, bad anatomy",
+                                            "clip":  [
+                                                         "1",
+                                                         1
+                                                     ]
+                                        }
+                         },
+                   "4":  {
+                             "class_type":  "EmptyLatentImage",
+                             "inputs":  {
+                                            "width":  1024,
+                                            "height":  1024,
+                                            "batch_size":  1
+                                        }
+                         },
+                   "5":  {
+                             "class_type":  "KSampler",
+                             "inputs":  {
+                                            "seed":  12345,
+                                            "steps":  25,
+                                            "cfg":  6.5,
+                                            "sampler_name":  "dpmpp_2m",
+                                            "scheduler":  "karras",
+                                            "denoise":  1.0,
+                                            "model":  [
+                                                          "1",
+                                                          0
+                                                      ],
+                                            "positive":  [
+                                                             "2",
+                                                             0
+                                                         ],
+                                            "negative":  [
+                                                             "3",
+                                                             0
+                                                         ],
+                                            "latent_image":  [
+                                                                 "4",
+                                                                 0
+                                                             ]
+                                        }
+                         },
+                   "6":  {
+                             "class_type":  "VAEDecode",
+                             "inputs":  {
+                                            "samples":  [
+                                                            "5",
+                                                            0
+                                                        ],
+                                            "vae":  [
+                                                        "1",
+                                                        2
+                                                    ]
+                                        }
+                         },
+                   "7":  {
+                             "class_type":  "ImageScaleBy",
+                             "inputs":  {
+                                            "image":  [
+                                                          "6",
+                                                          0
+                                                      ],
+                                            "upscale_method":  "lanczos",
+                                            "scale_by":  1.5
+                                        }
+                         },
+                   "8":  {
+                             "class_type":  "VAEEncode",
+                             "inputs":  {
+                                            "pixels":  [
+                                                           "7",
+                                                           0
+                                                       ],
+                                            "vae":  [
+                                                        "1",
+                                                        2
+                                                    ]
+                                        }
+                         },
+                   "9":  {
+                             "class_type":  "KSampler",
+                             "inputs":  {
+                                            "seed":  12345,
+                                            "steps":  20,
+                                            "cfg":  6.5,
+                                            "sampler_name":  "dpmpp_2m",
+                                            "scheduler":  "karras",
+                                            "denoise":  0.4,
+                                            "model":  [
+                                                          "1",
+                                                          0
+                                                      ],
+                                            "positive":  [
+                                                             "2",
+                                                             0
+                                                         ],
+                                            "negative":  [
+                                                             "3",
+                                                             0
+                                                         ],
+                                            "latent_image":  [
+                                                                 "8",
+                                                                 0
+                                                             ]
+                                        }
+                         },
+                   "10":  {
+                              "class_type":  "VAEDecode",
+                              "inputs":  {
+                                             "samples":  [
+                                                             "9",
+                                                             0
+                                                         ],
+                                             "vae":  [
+                                                         "1",
+                                                         2
+                                                     ]
+                                         }
+                          },
+                   "11":  {
+                              "class_type":  "UltralyticsDetectorProvider",
+                              "inputs":  {
+                                             "model_name":  "bbox/hand_yolov8s.pt"
+                                         }
+                          },
+                   "12":  {
+                              "class_type":  "FaceDetailer",
+                              "inputs":  {
+                                             "image":  [
+                                                           "16",
+                                                           0
+                                                       ],
+                                             "model":  [
+                                                           "1",
+                                                           0
+                                                       ],
+                                             "clip":  [
+                                                          "1",
+                                                          1
+                                                      ],
+                                             "vae":  [
+                                                         "1",
+                                                         2
+                                                     ],
+                                             "positive":  [
+                                                              "2",
+                                                              0
+                                                          ],
+                                             "negative":  [
+                                                              "3",
+                                                              0
+                                                          ],
+                                             "bbox_detector":  [
+                                                                   "11",
+                                                                   0
+                                                               ],
+                                             "guide_size":  512,
+                                             "guide_size_for":  true,
+                                             "max_size":  1024,
+                                             "seed":  12345,
+                                             "steps":  20,
+                                             "cfg":  6.5,
+                                             "sampler_name":  "dpmpp_2m",
+                                             "scheduler":  "karras",
+                                             "denoise":  0.45,
+                                             "feather":  5,
+                                             "noise_mask":  true,
+                                             "force_inpaint":  true,
+                                             "bbox_threshold":  0.5,
+                                             "bbox_dilation":  10,
+                                             "bbox_crop_factor":  3.0,
+                                             "sam_detection_hint":  "none",
+                                             "sam_dilation":  0,
+                                             "sam_threshold":  0.93,
+                                             "sam_bbox_expansion":  0,
+                                             "sam_mask_hint_threshold":  0.7,
+                                             "sam_mask_hint_use_negative":  "False",
+                                             "drop_size":  10,
+                                             "wildcard":  "",
+                                             "cycle":  1
+                                         }
+                          },
+                   "13":  {
+                              "class_type":  "UltralyticsDetectorProvider",
+                              "inputs":  {
+                                             "model_name":  "bbox/face_yolov8m.pt"
+                                         }
+                          },
+                   "14":  {
+                              "class_type":  "FaceDetailer",
+                              "inputs":  {
+                                             "image":  [
+                                                           "12",
+                                                           0
+                                                       ],
+                                             "model":  [
+                                                           "1",
+                                                           0
+                                                       ],
+                                             "clip":  [
+                                                          "1",
+                                                          1
+                                                      ],
+                                             "vae":  [
+                                                         "1",
+                                                         2
+                                                     ],
+                                             "positive":  [
+                                                              "2",
+                                                              0
+                                                          ],
+                                             "negative":  [
+                                                              "3",
+                                                              0
+                                                          ],
+                                             "bbox_detector":  [
+                                                                   "13",
+                                                                   0
+                                                               ],
+                                             "guide_size":  768,
+                                             "guide_size_for":  true,
+                                             "max_size":  1024,
+                                             "seed":  12345,
+                                             "steps":  25,
+                                             "cfg":  6.5,
+                                             "sampler_name":  "dpmpp_2m",
+                                             "scheduler":  "karras",
+                                             "denoise":  0.5,
+                                             "feather":  5,
+                                             "noise_mask":  true,
+                                             "force_inpaint":  true,
+                                             "bbox_threshold":  0.5,
+                                             "bbox_dilation":  10,
+                                             "bbox_crop_factor":  3.0,
+                                             "sam_detection_hint":  "none",
+                                             "sam_dilation":  0,
+                                             "sam_threshold":  0.93,
+                                             "sam_bbox_expansion":  0,
+                                             "sam_mask_hint_threshold":  0.7,
+                                             "sam_mask_hint_use_negative":  "False",
+                                             "drop_size":  10,
+                                             "wildcard":  "",
+                                             "cycle":  1
+                                         }
+                          },
+                   "15":  {
+                              "class_type":  "SaveImage",
+                              "inputs":  {
+                                             "filename_prefix":  "autofix",
+                                             "images":  [
+                                                            "14",
+                                                            0
+                                                        ]
+                                         }
+                          },
+                   "17":  {
+                              "class_type":  "UltralyticsDetectorProvider",
+                              "inputs":  {
+                                             "model_name":  "bbox/foot_yolov8x_v2.pt"
+                                         }
+                          },
+                   "16":  {
+                              "class_type":  "FaceDetailer",
+                              "inputs":  {
+                                             "image":  [
+                                                           "10",
+                                                           0
+                                                       ],
+                                             "model":  [
+                                                           "1",
+                                                           0
+                                                       ],
+                                             "clip":  [
+                                                          "1",
+                                                          1
+                                                      ],
+                                             "vae":  [
+                                                         "1",
+                                                         2
+                                                     ],
+                                             "positive":  [
+                                                              "2",
+                                                              0
+                                                          ],
+                                             "negative":  [
+                                                              "3",
+                                                              0
+                                                          ],
+                                             "bbox_detector":  [
+                                                                   "17",
+                                                                   0
+                                                               ],
+                                             "guide_size":  512,
+                                             "guide_size_for":  true,
+                                             "max_size":  1024,
+                                             "seed":  12345,
+                                             "steps":  20,
+                                             "cfg":  6.5,
+                                             "sampler_name":  "dpmpp_2m",
+                                             "scheduler":  "karras",
+                                             "denoise":  0.5,
+                                             "feather":  5,
+                                             "noise_mask":  true,
+                                             "force_inpaint":  true,
+                                             "bbox_threshold":  0.45,
+                                             "bbox_dilation":  10,
+                                             "bbox_crop_factor":  3.0,
+                                             "sam_detection_hint":  "none",
+                                             "sam_dilation":  0,
+                                             "sam_threshold":  0.93,
+                                             "sam_bbox_expansion":  0,
+                                             "sam_mask_hint_threshold":  0.7,
+                                             "sam_mask_hint_use_negative":  "False",
+                                             "drop_size":  10,
+                                             "wildcard":  "",
+                                             "cycle":  1
+                                         }
+                          }
+               },
+    "client_id":  "dsh-autofix"
+}

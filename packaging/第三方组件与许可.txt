@@ -1,0 +1,22 @@
+﻿第三方组件与许可说明
+====================
+
+本安装包本身不包含 ComfyUI、模型文件或第三方插件。程序会在用户确认后从公开源下载这些组件。
+
+下载的组件包括但不限于：
+
+- ComfyUI：https://github.com/Comfy-Org/ComfyUI
+- ComfyUI Impact Pack / Subpack
+- comfyui_controlnet_aux
+- ComfyUI_IPAdapter_plus
+- ComfyUI-ReActor
+- Juggernaut XL 模型
+- ControlNet OpenPose SDXL
+- IP-Adapter Plus Face SDXL
+- CLIP Vision 模型
+- 人脸、手部和脚部检测模型
+- InsightFace / ReActor 所需模型
+
+各组件和模型可能使用不同的开源许可证、商业使用限制或再分发条款。发布、销售或商业部署前，请逐项确认原作者许可证。不要把第三方模型直接打进商业安装包，除非许可证明确允许。
+
+使用者应确保上传的参考图片、生成内容和换脸用途拥有必要授权，并遵守当地法律和平台规则。

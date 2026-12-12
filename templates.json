@@ -1,0 +1,245 @@
+﻿{
+    "姿势":  {
+               "站姿":  "standing, full body, natural posture",
+               "坐姿":  "sitting on a chair, relaxed posture",
+               "蹲姿":  "crouching low, both feet flat on the ground",
+               "跪姿":  "kneeling on the floor, upright torso",
+               "躺姿":  "lying on the bed, relaxed",
+               "行走":  "walking forward, mid stride",
+               "奔跑":  "running, dynamic motion",
+               "舞蹈":  "dancing, graceful pose",
+               "背影":  "from behind, back view",
+               "侧身":  "side view, profile",
+               "脚踩实地":  "both feet planted firmly on the ground, feet flat, soles touching the floor, weight evenly distributed, natural contact shadow, grounded stance",
+               "半蹲":  "half squat, knees bent around 90 degrees, hips lowered, back straight, thighs nearly parallel to the floor, both feet flat on the ground, contact shadow",
+               "单膝跪地":  "kneeling on one knee, one knee touching the ground, other foot planted flat, upright torso, hands resting on knee",
+               "抱膝蹲":  "crouching with knees hugged to chest, arms wrapped around knees, compact pose, feet flat on the ground",
+               "踮脚":  "standing on tiptoes, heels raised, weight on the balls of the feet, toes touching the ground",
+               "弓步":  "lunge pose, one leg forward and bent, rear leg extended, hips lowered, torso upright",
+               "叉腰":  "standing with hands on hips, elbows out, confident upright stance",
+               "跷二郎腿":  "sitting with legs crossed at the knees, one leg over the other, relaxed posture",
+               "侧躺":  "lying on one side, body stretched out, head resting on one arm, legs together",
+               "背手蹲踞":  "hands behind back, legs spread, squat position"
+           },
+    "面容":  {
+               "精致亚洲脸":  "delicate East Asian facial features, oval face, soft skin",
+               "成熟女性":  "mature woman, elegant facial features",
+               "可爱少女":  "cute young woman, round face, youthful",
+               "英俊男性":  "handsome man, strong jawline",
+               "老年人":  "elderly person, wrinkles, grey hair",
+               "自然雀斑":  "natural freckles, clear skin"
+           },
+    "表情":  {
+               "微笑":  "gentle smile, closed mouth",
+               "露齿笑":  "bright smile, showing teeth",
+               "中性":  "neutral expression, calm",
+               "惊讶":  "surprised expression, wide eyes",
+               "害羞":  "shy expression, blushing",
+               "闭眼":  "eyes closed, peaceful",
+               "回眸":  "looking back over shoulder"
+           },
+    "光线":  {
+               "黄金时刻":  "golden hour sunlight, warm tones",
+               "柔光棚拍":  "soft studio lighting, softbox",
+               "窗光":  "natural window light, side lighting",
+               "霓虹":  "neon lights, cyberpunk colors",
+               "逆光":  "backlit, rim light",
+               "阴天":  "overcast soft light"
+           },
+    "镜头":  {
+               "特写":  "close-up portrait, face fills frame",
+               "半身":  "upper body shot",
+               "全身":  "full body shot",
+               "低角度":  "low angle shot",
+               "高角度":  "high angle shot",
+               "85mm":  "85mm lens, shallow depth of field",
+               "广角":  "24mm wide angle"
+           },
+    "风格":  {
+               "写实摄影":  "photorealistic, natural skin texture",
+               "电影感":  "cinematic still, film grain, dramatic lighting",
+               "胶片":  "35mm film photo, kodak portra",
+               "动漫":  "anime style, illustration",
+               "油画":  "oil painting, brush strokes"
+           },
+    "场景":  {
+               "海滩":  "on a sandy beach, ocean in background",
+               "街道":  "city street, urban background",
+               "森林":  "in a forest, sunlight through trees",
+               "卧室":  "in a cozy bedroom",
+               "摄影棚":  "seamless studio background"
+           },
+    "构图":  {
+               "三分法":  "rule of thirds composition",
+               "居中":  "centered composition",
+               "对称":  "symmetrical composition"
+           },
+    "服装":  {
+               "日常休闲":  "casual outfit, jeans and t-shirt",
+               "连衣裙":  "elegant dress, flowing fabric",
+               "泳装":  "swimwear, beach outfit",
+               "职业装":  "business suit, formal attire",
+               "汉服":  "traditional chinese hanfu, flowing sleeves",
+               "运动装":  "sportswear, athletic outfit",
+               "内衣":  "lingerie, lace details"
+           },
+    "发型":  {
+               "长直发":  "long straight black hair",
+               "大波浪":  "long wavy hair, voluminous curls",
+               "短 bob":  "short bob haircut",
+               "双马尾":  "twin tails, youthful hairstyle",
+               "盘发":  "elegant updo, bun hairstyle",
+               "丸子头":  "messy bun, casual updo",
+               "短发":  "pixie cut, short hair"
+           },
+    "年龄":  {
+               "青年":  "young adult in their twenties",
+               "中年":  "middle-aged, mature appearance",
+               "老年":  "elderly, aged appearance"
+           },
+    "天气":  {
+               "晴天":  "clear sunny day",
+               "雨天":  "rainy day, wet ground, raindrops",
+               "雪天":  "snowy day, falling snow",
+               "雾天":  "foggy atmosphere, misty",
+               "阴天":  "overcast sky, soft light"
+           },
+    "氛围":  {
+               "温柔":  "gentle and warm atmosphere",
+               "冷艳":  "cold and elegant mood",
+               "忧郁":  "melancholic, moody atmosphere",
+               "神秘":  "mysterious, dark atmosphere",
+               "活力":  "energetic, vibrant mood",
+               "可爱少女":  "cute young woman, round face with soft cheeks, big bright eyes, light blush, sweet smile, twin tails with hair ribbon, pastel dress, head tilted slightly, looking at viewer, soft natural light, warm tones, clean background, 35mm photography, high detail"
+           },
+    "眼睛":  {
+               "杏眼":  "almond-shaped eyes, soft gaze",
+               "丹凤眼":  "phoenix eyes, upturned outer corners",
+               "圆眼":  "round eyes, innocent look",
+               "桃花眼":  "peach blossom eyes, slightly curved lower lid",
+               "下垂眼":  "droopy eyes, gentle expression",
+               "异色瞳":  "heterochromia, two different eye colors",
+               "双眼皮":  "double eyelids, defined crease",
+               "单眼皮":  "monolid eyes, clean upper lid"
+           },
+    "眉毛":  {
+               "柳叶眉":  "willow leaf eyebrows, soft arch",
+               "平眉":  "straight eyebrows, flat shape",
+               "剑眉":  "sword-shaped eyebrows, sharp angle",
+               "野生眉":  "natural bushy eyebrows, individual hairs",
+               "细眉":  "thin delicate eyebrows",
+               "挑眉":  "arched eyebrows, raised"
+           },
+    "嘴巴":  {
+               "薄唇":  "thin lips, subtle shape",
+               "厚唇":  "full plump lips",
+               "樱桃小嘴":  "small cherry lips",
+               "微笑唇":  "upturned lip corners, slight smile",
+               "唇珠":  "defined cupid\u0027s bow, lip bead",
+               "自然唇色":  "natural lip color, soft pink"
+           },
+    "妆容":  {
+               "清透裸妆":  "clean natural makeup, dewy skin",
+               "韩系水光":  "korean glass skin makeup, glossy finish",
+               "欧美浓妆":  "dramatic western makeup, contoured",
+               "烟熏妆":  "smoky eye makeup, dark shadow",
+               "日系甜美":  "soft japanese makeup, blush cheeks",
+               "复古红唇":  "vintage red lipstick, classic makeup",
+               "无妆感":  "barely-there makeup, no-makeup look"
+           },
+    "皮肤":  {
+               "白皙":  "fair porcelain skin, soft tone",
+               "冷白皮":  "cool-toned pale skin",
+               "小麦色":  "sun-tanned skin, warm bronze tone",
+               "光滑细腻":  "smooth flawless skin, fine texture",
+               "真实毛孔":  "visible skin pores, realistic texture",
+               "自然雀斑":  "natural freckles across nose and cheeks",
+               "水光肌":  "dewy glowing skin, hydrated look",
+               "哑光肌":  "matte skin, no shine",
+               "成熟纹理":  "mature skin texture, fine lines",
+               "晒红":  "sun-kissed skin, slight redness"
+           },
+    "负面":  {
+               "通用质量":  "blurry, low quality, watermark, text, jpeg artifacts",
+               "人体结构":  "deformed hands, extra fingers, deformed feet, extra toes, bad anatomy",
+               "穿模":  "intersecting objects, merged limbs, clipping",
+               "多余肢体":  "extra limbs, extra arms, extra legs",
+               "脚部穿模":  "feet clipping through the ground, feet sinking into the floor, soles intersecting the ground, toes buried in ground, feet merged with floor",
+               "脚部悬空":  "floating feet, feet hovering above the ground, no contact shadow, disconnected from ground",
+               "脚部融合":  "feet fused together, merged toes, melted feet, deformed feet, extra toes",
+               "地面融合":  "body merged into the floor, legs melting into ground, limbs blending into background, missing contact shadow",
+               "脚踝畸形":  "broken ankles, twisted feet, unnatural foot angle, deformed heels"
+           },
+    "种族":  {
+               "东亚":  "East Asian, Chinese, fair skin, dark hair",
+               "日系":  "Japanese, East Asian",
+               "韩系":  "Korean, East Asian",
+               "东南亚":  "Southeast Asian, tan skin",
+               "白人":  "Caucasian, fair skin",
+               "斯拉夫":  "Slavic, Eastern European, light skin, high cheekbones, light brown hair",
+               "日耳曼":  "Germanic, Northern European, fair skin, blonde or light brown hair, blue or grey eyes",
+               "凯尔特":  "Celtic, Irish or Scottish, pale skin, freckles, red or dark hair",
+               "北欧":  "Nordic, Scandinavian, fair skin, light hair, blue eyes",
+               "南欧":  "Southern European, Mediterranean, olive skin, dark hair, dark eyes",
+               "黑人":  "Black African, dark skin",
+               "拉丁":  "Latina, olive skin",
+               "混血":  "mixed race, Eurasian",
+               "中东":  "Middle Eastern, olive skin",
+               "南亚":  "South Asian, brown skin",
+               "波斯":  "Persian, Iranian, olive skin, dark hair, strong eyebrows",
+               "突厥":  "Turkic, Central Asian, light olive skin, dark hair",
+               "阿拉伯":  "Arab, Middle Eastern, olive skin, dark hair, dark eyes",
+               "蒙古":  "Mongolian, East Asian, broad face, dark hair"
+           },
+    "身体朝向":  {
+                 "正面":  "front view, facing the viewer",
+                 "四分之三侧":  "three-quarter view, slightly turned",
+                 "侧面":  "side view, profile",
+                 "背面":  "back view, seen from behind",
+                 "背面回眸":  "back view, looking back over shoulder",
+                 "仰视":  "low angle view, viewed from below",
+                 "俯视":  "high angle view, viewed from above"
+             },
+    "眼神朝向":  {
+                 "看向镜头":  "looking at viewer, eye contact, direct gaze",
+                 "看向侧方":  "looking away, side glance, gazing to the side",
+                 "向下看":  "looking down, downward gaze, lowered eyes",
+                 "向上看":  "looking up, upward gaze, raised eyes",
+                 "闭眼":  "eyes closed, peaceful expression",
+                 "半闭眼":  "half-closed eyes, sleepy gaze",
+                 "回眸":  "looking back over shoulder, glance backward",
+                 "远望":  "gazing into the distance, distant look",
+                 "害羞":  "looking away shyly, timid gaze, blushing",
+                 "惊讶":  "wide-eyed, surprised expression"
+             },
+    "面部朝向":  {
+                 "正视":  "face facing forward, frontal face, looking straight ahead",
+                 "微侧":  "face slightly turned, slight angle",
+                 "四分之三侧脸":  "three-quarter face, face turned to the side",
+                 "侧脸":  "side profile face, profile view",
+                 "仰头":  "head tilted up, chin raised, face angled upward",
+                 "低头":  "head tilted down, chin lowered, face angled downward",
+                 "回眸":  "face turned back over shoulder, looking back",
+                 "俯视脸":  "face seen from above, high angle on face",
+                 "仰视脸":  "face seen from below, low angle on face"
+             },
+    "项圈":  {
+               "铁质项圈":  "iron collar, metal neck ring, forged steel choker",
+               "可爱颈环":  "cute neck ring, kawaii choker, ribbon neckband",
+               "皮革项圈":  "leather collar, black leather choker with buckle",
+               "蕾丝颈环":  "lace choker, delicate lace neckband",
+               "铃铛项圈":  "bell collar, choker with small bell",
+               "锁链项圈":  "chain collar, linked metal choker with chain",
+               "珍珠颈环":  "pearl choker, pearl neck ring"
+           },
+    "伤痕":  {
+               "火伤":  "burn scars, scorched skin, healed burn marks, reddish burn texture",
+               "鞭伤":  "whip marks, long red welts, lash scars on skin",
+               "针刺伤":  "needle puncture marks, small dot scars, pinprick wounds",
+               "擦伤":  "scrapes, abrasions, grazed skin, raw red patches",
+               "淤青":  "bruises, purple bruised skin, contusions",
+               "刀伤":  "cut wounds, thin blade scars, slash marks",
+               "抓痕":  "scratch marks, claw scratches, red nail trails",
+               "冻伤":  "frostbite marks, pale blistered skin, cold damage"
+           }
+}

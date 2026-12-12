@@ -1,0 +1,58 @@
+# Local dependencies and models
+ComfyUI_windows_portable/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.gguf
+
+# User data
+output/
+tmp/
+backup/
+dist/
+portable/
+testboot/
+release/
+temp/
+tests/artifacts/
+runtime.json
+settings.json
+generation_history.json
+prompt_history.json
+timings.csv
+cleanup.log
+*.log
+
+# Build outputs
+*.exe
+*.msi
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Secrets and certificates
+.env
+.env.*
+*.pem
+*.pfx
+*.cer
+*.key
+
+# IDE and operating system
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# PowerShell temporary files
+*.tmp
+*.bak

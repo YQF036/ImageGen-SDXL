@@ -1,0 +1,49 @@
+name: Windows CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show PowerShell versions
+        shell: powershell
+        run: |
+          $PSVersionTable
+          powershell.exe -NoProfile -Command '$PSVersionTable'
+
+      - name: Run non-UI tests
+        shell: powershell
+        run: |
+          $env:IMAGEGEN_SKIP_UI = "1"
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tests\Test-App.ps1
+
+      - name: Scan for committed secrets and machine-specific paths
+        shell: powershell
+        run: |
+          $pattern = 'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|C:\\Users\\[^\\]+|[A-Za-z]:\\ai'
+          $files = Get-ChildItem -Recurse -File |
+            Where-Object {
+              $_.FullName -notmatch '\\.git\\' -and
+              $_.FullName -notmatch '\\.github\\workflows\\ci\.yml$'
+            }
+          $hits = $files | Select-String -Pattern $pattern -ErrorAction SilentlyContinue
+          if ($hits) {
+            $hits | ForEach-Object { Write-Error ("{0}:{1}: sensitive pattern" -f $_.Path, $_.LineNumber) }
+            exit 1
+          }
+
+      - name: Git whitespace check
+        shell: powershell
+        run: git diff --check HEAD~0
